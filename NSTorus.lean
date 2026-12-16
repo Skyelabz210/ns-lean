@@ -7,6 +7,7 @@
     3. Lemmas      — L1–L3: energy identity, uniform bounds, time derivative
     4. Compactness — T1–T4: weak/strong compactness, nonlinear limit, continuum bridge
     5. DKAM        — DKAM subcriticality (deg S < ρ B) and D-030 winding-energy bound
+    6. StarRoundTrip — signed residue reconstruction, four-sample observation and calibrated return
 
   Build with: lake build
   Known gaps (by design, marked `sorry`):
@@ -21,3 +22,4 @@ import NSTorus.Definitions
 import NSTorus.Lemmas
 import NSTorus.Compactness
 import NSTorus.DKAM
+import NSTorus.StarRoundTrip
